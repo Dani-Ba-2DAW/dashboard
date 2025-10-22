@@ -1,0 +1,18 @@
+#pma_navigation_tree {
+    height: 100%;
+}
+
+#pma_navigation_resizer {
+    cursor: unset;
+}
+
+.navbar-nav .nav-item .nav-link,
+.nav-pills .nav-item .nav-link {
+    padding: .5rem 1rem;
+}
+
+#pma_navigation_tree_content a.hover_show_full {
+    width: 100%;
+    padding: 6px 10px;
+    display: block;
+}
